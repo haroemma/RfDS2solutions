@@ -8,3 +8,22 @@ output: html_document
 ```{r setup, include = FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
+
+```{r healthcare-coverage}
+csps <- c(
+  "CSPS Pissy",
+  "CSPS Koudiere",
+  "CSPS Cissin",
+  "CSPS Boassa",
+  "CSPS Kossodo",
+  "CSPS Tanghin",
+  "CSPS Somgande",
+  "CSPS Baskuy",
+  "CSPS Nongremassom",
+  "CSPS Kilwin"
+)
+Couverture <- sample(15:100, size = 10, replace = TRUE)
+
+df <- data.frame(CSPS = csps, Couverture = Couverture)
+df
+```
