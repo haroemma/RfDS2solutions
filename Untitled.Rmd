@@ -26,4 +26,14 @@ Couverture <- sample(15:100, size = 10, replace = TRUE)
 
 df <- data.frame(CSPS = csps, Couverture = Couverture)
 df
+
+Status_cpn4 <- character()
+for (i in 1:length(Couverture)) {
+  if (Couverture[i] >= 60) {
+    Status_cpn4[i] <- paste("Norme", csps[i], sep = " ")
+  } else {
+    Status_cpn4[i] <- paste("Alerte", csps[i], sep = " ")
+  }
+}
+Status_cpn4
 ```
