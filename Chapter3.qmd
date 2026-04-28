@@ -78,3 +78,14 @@ share:
     ```
 
     This time, the bar plot, i.e. `my_bar_plot` is saved into the file `mpg-plot.png` because in the arguments to the function `ggsave()` we have specified the name of the plot. The plot argument tells `ggsave()` the Plot to save, and by default, it goes to the last plot displayed.
+
+5.  **Générer un vecteur contenant les nombres entiers de 15 à 100 et assigner ce vecteur à l'objet `couvertures`.**
+
+    En R, l'opérateur `:` crée une séquence d'entiers consécutifs. Le code ci-dessous crée le vecteur `15, 16, 17, ..., 100` et l'assigne à l'objet `couvertures` :
+
+    ```{r}
+    #| label: q5-integer-vector
+
+    couvertures <- 15:100
+    couvertures
+    ```
